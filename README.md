@@ -14,6 +14,13 @@ Their code is private. The sites are live, so you can use both.
 
 React, TypeScript and Supabase, built with Lovable and Claude. I review what ships.
 
+## Training
+
+**Ironhack**
+
+- Web development bootcamp: MongoDB, Express, React and Node (MERN)
+- Python and Django
+
 ## Work with me
 
 [See what I offer](https://ebizbyte.com/work-with-me) or write to [mike@ebizbyte.com](mailto:mike@ebizbyte.com).
