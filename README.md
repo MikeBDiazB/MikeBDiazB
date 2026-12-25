@@ -10,7 +10,7 @@ I build websites, landing pages and web apps for small online businesses. My bac
 
 Their code is private. The sites are live, so you can use both.
 
-**[Blogspot](https://github.com/MikeBDiazB/blogspot)** · A blog platform with accounts, posts and images, on MongoDB, Express, React and Node. Its code is open.
+**[Inkpost](https://github.com/MikeBDiazB/inkpost)** · A blog platform with accounts, posts and images, on MongoDB, Express, React and Node. Its code is open.
 
 ## How I work
 
