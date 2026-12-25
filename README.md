@@ -12,6 +12,8 @@ Their code is private. The sites are live, so you can use both.
 
 **[Inkpost](https://github.com/MikeBDiazB/inkpost)** · A blog platform with accounts, posts and images, on MongoDB, Express, React and Node. Its code is open.
 
+**[Space Invaders](https://github.com/MikeBDiazB/space-invaders)** · The arcade classic as a browser game, in plain JavaScript with no libraries. Its code is open too.
+
 ## How I work
 
 React, TypeScript and Supabase, built with Lovable and Claude. I review what ships.
