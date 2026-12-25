@@ -8,9 +8,9 @@ I build websites, landing pages and web apps for small online businesses. My bac
 
 **[ebizbyte](https://ebizbyte.com)** · A digital business site with articles, tool reviews, a free six-part business plan, a shop and an automated newsletter.
 
-Their code is private. The sites are live, so you can use both.
+The code of these two is private, but the sites are live. The next two are open, code included.
 
-**[Inkpost](https://github.com/MikeBDiazB/inkpost)** · A blog platform with accounts, posts and images, on MongoDB, Express, React and Node. Its code is open.
+**[Inkpost](https://github.com/MikeBDiazB/inkpost)** · A blog platform with accounts, posts and images, on MongoDB, Express, React and Node. [Try it here](https://inkpost-phi.vercel.app).
 
 **[Space Invaders](https://github.com/MikeBDiazB/space-invaders)** · The arcade classic as a browser game, in plain JavaScript with no libraries. [Play it here](https://mikebdiazb.github.io/space-invaders/).
 
